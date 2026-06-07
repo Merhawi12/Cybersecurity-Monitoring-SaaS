@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(220 25% 8%);
+  --color-foreground: hsl(210 40% 96%);
+  --color-card: hsl(220 25% 11%);
+  --color-card-foreground: hsl(210 40% 96%);
+  --color-border: hsl(220 20% 18%);
+  --color-input: hsl(220 20% 18%);
+  --color-ring: hsl(210 80% 56%);
+  --color-primary: hsl(210 80% 56%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-secondary: hsl(220 20% 16%);
+  --color-secondary-foreground: hsl(210 40% 96%);
+  --color-muted: hsl(220 20% 16%);
+  --color-muted-foreground: hsl(215 20% 55%);
+  --color-accent: hsl(220 20% 16%);
+  --color-accent-foreground: hsl(210 40% 96%);
+  --color-destructive: hsl(0 72% 51%);
+  --color-destructive-foreground: hsl(0 0% 100%);
+  --color-sidebar: hsl(220 25% 10%);
+  --color-sidebar-foreground: hsl(0 0% 90%);
+  --color-sidebar-border: hsl(220 20% 18%);
+  --color-sidebar-accent: hsl(220 20% 16%);
+  --color-threat-critical: #ef4444;
+  --color-threat-high: #f97316;
+  --color-threat-medium: #eab308;
+  --color-threat-low: #22c55e;
+  --color-threat-info: #3b82f6;
+  --radius: 0.5rem;
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+/* CSS variable aliases for component compatibility */
+:root {
+  --background: 220 25% 8%;
+  --foreground: 210 40% 96%;
+  --card: 220 25% 11%;
+  --card-foreground: 210 40% 96%;
+  --border: 220 20% 18%;
+  --input: 220 20% 18%;
+  --ring: 210 80% 56%;
+  --primary: 210 80% 56%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 20% 16%;
+  --secondary-foreground: 210 40% 96%;
+  --muted: 220 20% 16%;
+  --muted-foreground: 215 20% 55%;
+  --accent: 220 20% 16%;
+  --accent-foreground: 210 40% 96%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --radius: 0.5rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: hsl(220 25% 10%); }
+::-webkit-scrollbar-thumb { background: hsl(220 20% 25%); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: hsl(220 20% 35%); }
